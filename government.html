@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Dashboard | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar dashboard-navbar">
+    <a class="brand" href="index.html">CampusConnect<span>.</span></a>
+    <nav>
+        <a href="role.html">Change Role</a>
+        <button class="small-button" onclick="logout()">Logout</button>
+    </nav>
+    <select id="languageSelect" onchange="changeLanguage(this.value)">
+    <option value="en">🇬🇧 English</option>
+    <option value="ta">🇮🇳 தமிழ்</option>
+    <option value="hi">🇮🇳 हिन्दी</option>
+    <option value="ml">🇮🇳 മലയാളം</option>
+    <option value="te">🇮🇳 తెలుగు</option>
+</select>
+</header>
+
+<main class="dashboard">
+
+    <section class="welcome-panel">
+        <span class="eyebrow">GOVERNMENT PORTAL</span>
+        <h1>Coordinate Action. Create Impact.</h1>
+        <p>Monitor community challenges and review contributions.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <p>Total Challenges</p>
+            <h2 id="govTotal">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Pending / Review</p>
+            <h2 id="govPending">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>In Progress</p>
+            <h2 id="govProgress">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Resolved</p>
+            <h2 id="govSolved">0</h2>
+        </article>
+    </section>
+
+    <section class="form-panel">
+        <h2>Citizen Challenges</h2>
+        <div id="governmentChallengeList" class="challenge-list"></div>
+    </section>
+
+    <section class="form-panel">
+        <h2>University Research Contributions</h2>
+        <div id="governmentUniversityList" class="challenge-list"></div>
+    </section>
+
+    <section class="form-panel">
+        <h2>Industry Contributions</h2>
+        <div id="governmentIndustryList" class="challenge-list"></div>
+    </section>
+
+</main>
+
+<footer>© 2026 CampusConnect | Team HACKSTORM</footer>
+
+</body>
+</html>
