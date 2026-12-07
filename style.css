@@ -1,0 +1,431 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root {
+    --primary: #5b5ce2;
+    --dark: #182344;
+    --muted: #6b7690;
+    --border: #e6e9f2;
+    --background: #f6f7fc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.navbar {
+    min-height: 72px;
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 0 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    font: 800 23px 'Manrope';
+}
+
+.brand span {
+    color: var(--primary);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.nav-cta {
+    padding: 11px 17px;
+    border-radius: 8px;
+    background: #eeeeff;
+    color: var(--primary);
+}
+
+button,
+.primary-button {
+    display: inline-block;
+    border: none;
+    border-radius: 9px;
+    padding: 13px 19px;
+    background: var(--primary);
+    color: white;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+button:hover,
+.primary-button:hover {
+    background: #4445c5;
+}
+
+.hero {
+    max-width: 1150px;
+    min-height: 550px;
+    margin: auto;
+    padding: 65px 22px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font: 800 clamp(38px, 5vw, 60px)/1.12 'Manrope';
+    letter-spacing: -2px;
+}
+
+.gradient {
+    color: #258e9b;
+}
+
+.hero p {
+    color: var(--muted);
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 25px;
+}
+
+.hero-visual {
+    height: 380px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.hero-circle {
+    height: 190px;
+    width: 190px;
+    border-radius: 42px;
+    background: linear-gradient(145deg, #5557d9, #898af5);
+    box-shadow: 0 25px 55px #5557d955;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transform: rotate(-6deg);
+}
+
+.hero-circle span {
+    font: 800 50px 'Manrope';
+}
+
+.hero-circle small {
+    font-size: 12px;
+}
+
+.floating-card {
+    position: absolute;
+    background: white;
+    padding: 14px 17px;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px #28345b14;
+    border: 1px solid var(--border);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.card-one { top: 25px; left: 0; }
+.card-two { top: 70px; right: 0; }
+.card-three { bottom: 65px; left: 0; }
+.card-four { bottom: 20px; right: 0; }
+
+.steps {
+    background: white;
+    padding: 40px 6%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    border-block: 1px solid var(--border);
+}
+
+.steps b {
+    color: var(--primary);
+}
+
+.steps p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.cta {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 0 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.cta h2 {
+    font: 700 27px 'Manrope';
+}
+
+.role-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 22px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h1 {
+    font: 800 40px 'Manrope';
+}
+
+.heading p {
+    color: var(--muted);
+}
+
+.role-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.role-card,
+.panel,
+.form-panel,
+.stat-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 22px;
+    box-shadow: 0 10px 30px #26345b08;
+}
+
+.role-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 275px;
+}
+
+.role-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: #eeeeff;
+    color: var(--primary);
+    font-size: 22px;
+}
+
+.role-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    flex: 1;
+}
+
+.role-card button {
+    width: 100%;
+    font-size: 11px;
+}
+
+.dashboard {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px 22px 70px;
+}
+
+.welcome-panel {
+    background: linear-gradient(110deg, #242b61, #5b5ce2);
+    color: white;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 22px;
+}
+
+.welcome-panel .eyebrow {
+    color: #c8caff;
+}
+
+.welcome-panel h1 {
+    font: 800 32px 'Manrope';
+    margin: 13px 0;
+}
+
+.welcome-panel p {
+    color: #e3e5ff;
+    line-height: 1.7;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    padding: 19px;
+}
+
+.stat-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 0;
+}
+
+.stat-card h2 {
+    color: var(--primary);
+    font: 800 28px 'Manrope';
+    margin: 8px 0 0;
+}
+
+.form-panel {
+    margin: 18px 0;
+    padding: 25px;
+}
+
+.form-panel h2 {
+    font: 700 21px 'Manrope';
+    margin: 0 0 15px;
+}
+
+.form-panel > p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 720px;
+}
+
+label {
+    font-size: 12px;
+    font-weight: 700;
+    margin: 12px 0 6px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce1ed;
+    border-radius: 8px;
+    font: 14px 'DM Sans';
+    color: var(--dark);
+    background: white;
+}
+
+select {
+    cursor: pointer;
+    appearance: auto;
+    min-height: 44px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+form button {
+    align-self: flex-start;
+    margin-top: 17px;
+}
+
+.message {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.challenge-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.challenge-card {
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 18px;
+    overflow-wrap: anywhere;
+}
+
+.challenge-card h3 {
+    font: 700 16px 'Manrope';
+    margin: 0 0 10px;
+}
+
+.challenge-card p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--muted);
+    margin: 6px 0;
+}
+
+.challenge-card button {
+    margin-top: 10px;
+}
+
+.empty-message {
+    color: #8490a5;
+    font-size: 13px;
+}
+
+.small-button {
+    background: #eeeeff;
+    color: var(--primary);
+    padding: 9px 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 23px;
+    background: white;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: #8791a4;
+}
+
+@media (max-width: 800px) {
+    .hero { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .role-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 540px) {
+    .navbar { padding: 0 15px; }
+    .hero { padding: 40px 18px; }
+    .hero-visual { transform: scale(.8); margin: -20px -35px; }
+    .steps, .role-grid, .challenge-list { grid-template-columns: 1fr; }
+    .cta { flex-direction: column; align-items: flex-start; }
+    .dashboard { padding: 22px 13px; }
+    .welcome-panel { padding: 24px; }
+    .welcome-panel h1 { font-size: 26px; }
+    .form-panel { padding: 19px; }
+    .role-page { padding: 40px 16px; }
+}
