@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Dashboard | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar dashboard-navbar">
+    <a class="brand" href="index.html">CampusConnect<span>.</span></a>
+    <nav>
+        <a href="role.html">Change Role</a>
+        <button class="small-button" onclick="logout()">Logout</button>
+    </nav>
+    <select id="languageSelect" onchange="changeLanguage(this.value)">
+    <option value="en">🇬🇧 English</option>
+    <option value="ta">🇮🇳 தமிழ்</option>
+    <option value="hi">🇮🇳 हिन्दी</option>
+    <option value="ml">🇮🇳 മലയാളം</option>
+    <option value="te">🇮🇳 తెలుగు</option>
+</select>
+</header>
+
+<main class="dashboard">
+
+    <section class="welcome-panel">
+        <span class="eyebrow">UNIVERSITY PORTAL</span>
+        <h1>Research. Innovate. Transform.</h1>
+        <p>Explore challenges and contribute research-based solutions.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <p>Available Challenges</p>
+            <h2 id="uniTotal">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Challenges Selected</p>
+            <h2 id="uniSelected">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Solutions Submitted</p>
+            <h2 id="uniSolutions">0</h2>
+        </article>
+    </section>
+
+    <section class="form-panel">
+        <h2>Explore Community Challenges</h2>
+        <div id="universityChallengeList" class="challenge-list"></div>
+    </section>
+
+    <section class="form-panel">
+        <h2>Submit Research & Solutions</h2>
+
+        <form id="universityForm">
+
+            <label for="uniChallenge">Select Challenge</label>
+            <select id="uniChallenge" required>
+                <option value="">Select a challenge</option>
+            </select>
+
+            <label for="uniName">University Name</label>
+            <input type="text" id="uniName"
+                   placeholder="Enter university name" required>
+
+            <label for="uniResearch">Research / Proposed Solution</label>
+            <textarea id="uniResearch" rows="5"
+                      placeholder="Describe your research or solution..."
+                      required></textarea>
+
+            <button type="submit" class="primary-button">
+                Submit Research →
+            </button>
+
+            <p id="uniMessage" class="message"></p>
+
+        </form>
+    </section>
+
+    <section class="form-panel">
+        <h2>Our Research Contributions</h2>
+        <div id="universitySolutionList" class="challenge-list"></div>
+    </section>
+
+</main>
+
+<footer>© 2026 CampusConnect | Team HACKSTORM</footer>
+
+</body>
+</html>
