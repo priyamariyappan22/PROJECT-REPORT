@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry Dashboard | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar dashboard-navbar">
+    <a class="brand" href="index.html">CampusConnect<span>.</span></a>
+    <nav>
+        <a href="role.html">Change Role</a>
+        <button class="small-button" onclick="logout()">Logout</button>
+    </nav>
+    <select id="languageSelect" onchange="changeLanguage(this.value)">
+    <option value="en">🇬🇧 English</option>
+    <option value="ta">🇮🇳 தமிழ்</option>
+    <option value="hi">🇮🇳 हिन्दी</option>
+    <option value="ml">🇮🇳 മലയാളം</option>
+    <option value="te">🇮🇳 తెలుగు</option>
+</select>
+</header>
+
+<main class="dashboard">
+
+    <section class="welcome-panel">
+        <span class="eyebrow">INDUSTRY PORTAL</span>
+        <h1>Expertise That Moves Communities Forward.</h1>
+        <p>Support community development through technology, resources and professional expertise.</p>
+    </section>
+
+    <section class="stats-grid">
+        <article class="stat-card">
+            <p>Available Challenges</p>
+            <h2 id="industryTotal">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p>Contributions Submitted</p>
+            <h2 id="industrySolutions">0</h2>
+        </article>
+    </section>
+
+    <section class="form-panel">
+        <h2>Explore Community Challenges</h2>
+        <div id="industryChallengeList" class="challenge-list"></div>
+    </section>
+
+    <section class="form-panel">
+        <h2>Provide Industry Support</h2>
+
+        <form id="industryForm">
+
+            <label for="industryChallenge">Select Challenge</label>
+            <select id="industryChallenge" required>
+                <option value="">Select a challenge</option>
+            </select>
+
+            <label for="industryName">Company / Organization Name</label>
+            <input type="text" id="industryName"
+                   placeholder="Enter company name" required>
+
+            <label for="industrySupport">Support / Contribution Details</label>
+            <textarea id="industrySupport" rows="5"
+                      placeholder="Describe your support, technology or resources..."
+                      required></textarea>
+
+            <button type="submit" class="primary-button">
+                Submit Contribution →
+            </button>
+
+            <p id="industryMessage" class="message"></p>
+
+        </form>
+    </section>
+
+    <section class="form-panel">
+        <h2>Our Industry Contributions</h2>
+        <div id="industryContributionList" class="challenge-list"></div>
+    </section>
+
+</main>
+
+<footer>© 2026 CampusConnect | Team HACKSTORM</footer>
+
+</body>
+</html>
