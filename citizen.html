@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citizen Dashboard | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="navbar dashboard-navbar">
+
+    <a class="brand" href="index.html">
+        CampusConnect<span>.</span>
+    </a>
+
+    <nav>
+        <a href="role.html" data-i18n="changeRole">Change Role</a>
+
+        <button class="small-button"
+                onclick="logout()"
+                data-i18n="logout">
+            Logout
+        </button>
+    </nav>
+
+    <!-- Language Selector -->
+    <select id="languageSelect" onchange="changeLanguage(this.value)">
+        <option value="en">🇬🇧 English</option>
+        <option value="ta">🇮🇳 தமிழ்</option>
+        <option value="hi">🇮🇳 हिन्दी</option>
+        <option value="ml">🇮🇳 മലയാളം</option>
+        <option value="te">🇮🇳 తెలుగు</option>
+    </select>
+
+</header>
+
+<main class="dashboard">
+
+    <!-- Welcome Section -->
+    <section class="welcome-panel">
+
+        <span class="eyebrow" data-i18n="citizenPortal">
+            CITIZEN PORTAL
+        </span>
+
+        <h1 data-i18n="welcomeHeading">
+            Your Voice. Your Community. Your Impact.
+        </h1>
+
+        <p data-i18n="welcomeDescription">
+            Report local problems and help create better communities.
+        </p>
+
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats-grid">
+
+        <article class="stat-card">
+            <p data-i18n="challengesSubmitted">Challenges Submitted</p>
+            <h2 id="citizenTotal">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p data-i18n="inProgress">In Progress</p>
+            <h2 id="citizenProgress">0</h2>
+        </article>
+
+        <article class="stat-card">
+            <p data-i18n="resolved">Resolved</p>
+            <h2 id="citizenResolved">0</h2>
+        </article>
+
+    </section>
+
+    <!-- Challenge Form -->
+    <section class="form-panel">
+
+        <h2 data-i18n="reportChallenge">
+            Report a Community Challenge
+        </h2>
+
+        <p data-i18n="describeProblem">
+            Describe the problem you want to bring to attention.
+        </p>
+
+        <form id="challengeForm">
+
+            <label for="challengeTitle" data-i18n="challengeTitle">
+                Challenge Title
+            </label>
+
+            <input
+                type="text"
+                id="challengeTitle"
+                placeholder="Enter challenge title"
+                data-i18n-placeholder="titlePlaceholder"
+                required
+            >
+
+            <label for="challengeCategory" data-i18n="category">
+                Category
+            </label>
+
+            <select id="challengeCategory" required>
+                <option value="" data-i18n="selectCategory">
+                    Select Category
+                </option>
+                <option>Water Management</option>
+                <option>Waste Management</option>
+                <option>Roads & Transport</option>
+                <option>Electricity & Street Lights</option>
+                <option>Public Health</option>
+                <option>Education</option>
+                <option>Environment</option>
+                <option>Other</option>
+            </select>
+
+            <label for="challengeLocation" data-i18n="location">
+                Location
+            </label>
+
+            <input
+                type="text"
+                id="challengeLocation"
+                placeholder="Enter location"
+                data-i18n-placeholder="locationPlaceholder"
+                required
+            >
+
+            <label for="challengeDescription" data-i18n="problemDescription">
+                Problem Description
+            </label>
+
+            <textarea
+                id="challengeDescription"
+                rows="5"
+                placeholder="Describe the problem..."
+                data-i18n-placeholder="problemPlaceholder"
+                required
+            ></textarea>
+
+            <button type="submit"
+                    class="primary-button"
+                    data-i18n="submitChallenge">
+                Submit Challenge →
+            </button>
+
+            <p id="citizenMessage" class="message"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Community Challenges -->
+    <section class="form-panel">
+
+        <h2 data-i18n="communityChallenges">
+            Community Challenges
+        </h2>
+
+        <div id="citizenChallengeList" class="challenge-list"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 CampusConnect | Team HACKSTORM
+</footer>
+
+</body>
+</html>
